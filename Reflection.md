@@ -1,0 +1,1 @@
+This lab helped me understand how GitHub can be used for collaborative requirements management. I learned how to organize requirements in the Wiki, track them using Issues and labels, and visualize progress with the board. Overall, it’s a useful tool, especially for teams already using GitHub for development.
